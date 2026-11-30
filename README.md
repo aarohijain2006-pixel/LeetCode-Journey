@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0118-pascals-triangle) |
 | [0164-maximum-gap](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0164-maximum-gap) |
+| [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0238-product-of-array-except-self) |
 | [0239-sliding-window-maximum](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0239-sliding-window-maximum) |
@@ -171,6 +172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0073-set-matrix-zeroes) |
+| [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0794-valid-tic-tac-toe-state](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0794-valid-tic-tac-toe-state) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 ## Prefix Sum
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0226-invert-binary-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
@@ -401,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0111-minimum-depth-of-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0199-binary-tree-right-side-view) |
+| [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0226-invert-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0662-maximum-width-of-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0958-check-completeness-of-a-binary-tree) |
@@ -450,4 +454,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0450-delete-node-in-a-bst](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0701-insert-into-a-binary-search-tree) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
