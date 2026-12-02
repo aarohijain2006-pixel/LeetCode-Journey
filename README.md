@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0904-fruit-into-baskets) |
 | [0907-sum-of-subarray-minimums](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0907-sum-of-subarray-minimums) |
 | [0912-sort-an-array](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0912-sort-an-array) |
+| [0994-rotting-oranges](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0994-rotting-oranges) |
 | [1004-max-consecutive-ones-iii](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/1004-max-consecutive-ones-iii) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
@@ -174,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0073-set-matrix-zeroes) |
 | [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0794-valid-tic-tac-toe-state](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0794-valid-tic-tac-toe-state) |
+| [0994-rotting-oranges](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0994-rotting-oranges) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 ## Prefix Sum
 |  |
@@ -408,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0226-invert-binary-tree) |
 | [0662-maximum-width-of-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0662-maximum-width-of-binary-tree) |
 | [0958-check-completeness-of-a-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0958-check-completeness-of-a-binary-tree) |
+| [0994-rotting-oranges](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/1448-count-good-nodes-in-binary-tree) |
 ## DP on Trees
 |  |
