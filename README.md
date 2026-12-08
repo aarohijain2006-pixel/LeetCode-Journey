@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0118-pascals-triangle) |
+| [0130-surrounded-regions](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0130-surrounded-regions) |
 | [0164-maximum-gap](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0164-maximum-gap) |
 | [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0204-count-primes) |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0073-set-matrix-zeroes](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0073-set-matrix-zeroes) |
+| [0130-surrounded-regions](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0794-valid-tic-tac-toe-state](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0794-valid-tic-tac-toe-state) |
 | [0994-rotting-oranges](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0994-rotting-oranges) |
@@ -350,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0113-path-sum-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0129-sum-root-to-leaf-numbers](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0129-sum-root-to-leaf-numbers) |
+| [0130-surrounded-regions](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0130-surrounded-regions) |
 | [0144-binary-tree-preorder-traversal](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0199-binary-tree-right-side-view) |
@@ -405,6 +408,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0104-maximum-depth-of-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0111-minimum-depth-of-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0111-minimum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0112-path-sum) |
+| [0130-surrounded-regions](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 | [0226-invert-binary-tree](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0226-invert-binary-tree) |
@@ -460,5 +464,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/aarohijain2006-pixel/LeetCode-Journey/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
